@@ -1,0 +1,5 @@
+- Bitmiş ayı bağlamaq olur: bağlı ayın qaimə, order və maaşını heç kim dəyişə bilmir
+- Üzləşmə aktı çap olunur, PDF və Excel kimi saxlanılır
+- Mal silinməsi; köçürmə, inventar və silinmə nömrəli sənəd kimi çap və ləğv olunur
+- Qaimə, akt və orderlərdə şirkətin loqosu
+- Əlavə qovluq seçəndə ora dərhal ehtiyat nüsxə yazılır

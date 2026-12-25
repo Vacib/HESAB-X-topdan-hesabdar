@@ -1,0 +1,5 @@
+Topdan Hesabdar 0.18.0 (sınaq)
+
+1. ZIP faylının üstünə sağ düymə ilə basın, "Extract All" (Hamısını çıxar) seçin.
+2. Açılan qovluqda BIRLESDIR faylını açın.
+3. Quraşdırma özü açılacaq.
