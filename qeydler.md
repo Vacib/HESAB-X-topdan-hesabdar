@@ -1,0 +1,1 @@
+- Qaimə təsdiqlənəndən sonra siyahı açılır, çap və PDF düymələri yuxarıda qalır
