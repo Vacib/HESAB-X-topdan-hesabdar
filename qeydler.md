@@ -1,0 +1,6 @@
+- Qiymətləri brend və ya kateqoriya üzrə bir dəfəyə dəyişmək, geri qaytarmaq; qiymət tarixçəsi
+- Bank çıxarışını Excel-dən yükləmək, eyni ödəniş iki dəfə yazılmır
+- Məzuniyyət və xəstəlik: iş günləri və ödəniş maaşa özü düşür
+- Müştəri üçün nisyə şərti: limitsiz, limit qədər və ya nisyə satılmır
+- Mal siləndə və sayımda partiya / seriya qalığı da azalır
+- Əlavə qovluqdakı köhnə gündəlik nüsxələr özü silinir
