@@ -1,0 +1,1 @@
+- Şirkət məlumatı yadda saxlanandan sonra forma bağlanır, yazdıqlarınız siyahı kimi görünür
