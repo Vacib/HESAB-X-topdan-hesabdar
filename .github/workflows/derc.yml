@@ -1,0 +1,23 @@
+name: Yeni versiyanı dərc et
+on:
+  workflow_dispatch:
+    inputs:
+      versiya:
+        description: Versiya (boş qoysanız, ən yenisi)
+        required: false
+        type: string
+permissions:
+  contents: write
+concurrency: derc
+jobs:
+  derc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Yoxla və dərc et
+        run: bash .github/scripts/derc.sh
+        env:
+          VERSIYA: ${{ inputs.versiya }}
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
