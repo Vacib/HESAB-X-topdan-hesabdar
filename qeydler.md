@@ -1,0 +1,5 @@
+- Bank çıxarışı: gələn pul məxaric kimi yazılmır, istiqaməti bilinməyən ödəniş və maaş özü seçilmir
+- Bayram, uzun xəstəlik və işdən çıxma günlərində maaş hesabı düzəldi
+- Barkodla sayımda növbəti barkod miqdar xanasına düşmür
+- Çap alınmayanda səbəbi yazılır
+- Alış qiymətini görməyə icazəsi olmayan işçidən maya faizi gizlədilir
