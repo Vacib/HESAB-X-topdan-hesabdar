@@ -1,0 +1,3 @@
+- Brend, brend kodu, orijinal kod və malın adı hər yerdə ayrı sütunlardadır: qaimələr, sifarişlər, anbar sənədləri və çap
+- Qaimədə cədvəl ekranın tam enini tutur, "Yekun" altındadır
+- Barkod oxuyucu ilə malları qaimədə ardıcıl oxutmaq olur
