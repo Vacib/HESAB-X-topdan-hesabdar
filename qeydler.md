@@ -1,0 +1,2 @@
+- Alışda təchizatçının qaimə nömrəsi və ya ödəniş müddəti boş qalanda təsdiqdən əvvəl soruşur
+- Sifarişdən yaranan alışda ödəniş müddəti təchizatçının kartından gəlir
