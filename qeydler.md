@@ -1,0 +1,2 @@
+- "Məhsul əlavə et" xanasında aşağı ox var: bütün mallar siyahıda açılır, seçirsiniz (alış, satış, sifariş, inventar, köçürmə, silinmə, etiket)
+- İnventar, köçürmə və mal silinməsi təsdiqlənəndən sonra pəncərə bağlanır, siyahı açılır
