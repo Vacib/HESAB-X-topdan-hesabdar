@@ -1,0 +1,3 @@
+- Təchizatçıya sifariş yaradandan sonra pəncərə bağlanır, sifarişlər siyahısı açılır
+- Qaimə və ya müştəri sifarişi ləğv ediləndə siyahıya qayıdır
+- Sifariş pəncərəsində "Cəmi" məbləği öz sütununun altındadır
