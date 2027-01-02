@@ -1,0 +1,4 @@
+- İşçilər siyahısında maaş, bu ayki avans, ödəniləcək pul və vəziyyət bir sətirdə
+- "Avans ver" düyməsi işçinin sətrində
+- İşçi kartı: avanslar, maaşlar, məzuniyyət və şəxsi məlumat bir yerdə
+- Maaş üç addımda: hesabla, yoxla və təsdiqlə, ödə
