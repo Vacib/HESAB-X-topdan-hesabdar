@@ -1,0 +1,1 @@
+- Nüsxədən bərpa əməliyyat jurnalına yazılır: kim, nə vaxt, hansı nüsxədən
