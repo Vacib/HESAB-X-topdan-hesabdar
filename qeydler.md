@@ -1,0 +1,2 @@
+- Ayarlarda yeni "Sıfırdan başla" bölməsi: yalnız əməliyyatları və ya bütün məlumatları silir
+- Silməzdən əvvəl ehtiyat nüsxə özü çıxır; admin şifrəsi və "SİL" sözü soruşulur
